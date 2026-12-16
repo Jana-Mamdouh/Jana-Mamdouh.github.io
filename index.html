@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jana Mamdouh — Computer Science student and full-stack developer based in Giza, Egypt.">
+<meta name="theme-color" content="#12253d">
+<title>Jana Mamdouh | Developer Portfolio</title>
+<style>
+:root{--ink:#152840;--secondary:#506074;--blue:#2862bc;--dark:#10243e;--paper:#fbfaf7;--white:#fff;--line:#dfe3e5;--max:1140px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #4798ec;outline-offset:5px}
+.wrap{width:min(var(--max),calc(100% - 96px));margin-inline:auto}
+.header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-size:16px;font-weight:750;letter-spacing:-.4px;white-space:nowrap}
+.logo{display:grid;place-items:center;width:40px;height:40px;border-radius:7px;background:var(--dark);color:white;font-size:15px;letter-spacing:-1px}
+.links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:650;color:var(--secondary)}
+.links a:hover,.contact-links a:hover{color:var(--blue)}
+.nav-action{border:1px solid var(--line);padding:9px 14px;border-radius:6px;color:var(--ink);white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.17fr .83fr;align-items:center;gap:64px;padding-block:100px 95px}
+.overline{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase;color:var(--blue)}
+.overline:before{content:"";width:24px;height:2px;background:var(--blue)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(58px,7.65vw,112px);line-height:.99;letter-spacing:-.075em;font-weight:750;margin:23px 0 25px}
+h1 span{display:block;color:var(--blue)}
+.hero-role{font-size:clamp(18px,2vw,23px);font-weight:650;letter-spacing:-.5px;line-height:1.4}
+.hero-desc{font-size:16px;color:var(--secondary);max-width:530px;margin-top:18px}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:49px;padding:10px 19px;border:1px solid var(--ink);border-radius:6px;font-weight:700;font-size:13px;transition:background .2s,color .2s}
+.btn-main{background:var(--dark);color:white}.btn-main:hover{background:var(--blue);border-color:var(--blue)}
+.btn-secondary{background:transparent}.btn-secondary:hover{background:#e9eef6}
+.profile{min-height:438px;background:var(--dark);border-radius:10px;color:white;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:30px;overflow:hidden}
+.profile:before,.profile:after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(157,185,221,.25);border-radius:50%;width:360px;height:360px;right:-175px;top:-105px}
+.profile:after{width:435px;height:435px;right:-165px;top:-75px}
+.profile-top,.profile-bottom,.monogram{position:relative;z-index:1}
+.profile-top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#cad9ee;font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:700}
+.profile-top span:last-child{font-weight:400}
+.monogram{font-size:clamp(88px,12vw,164px);font-weight:750;letter-spacing:-.12em;line-height:1;color:#e0ebff;align-self:center;padding-right:.1em}
+.profile-bottom{border-top:1px solid #41526b;padding-top:18px}
+.profile-bottom p{font-size:12px;color:#aec4e2;margin-top:3px}
+.location{font-size:15px;font-weight:700}
+.section{padding-block:88px;border-top:1px solid var(--line)}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:35px}
+h2{font-size:clamp(32px,4vw,50px);line-height:1.11;letter-spacing:-.045em;margin-top:10px}
+.section-description{color:var(--secondary);max-width:440px;font-size:15px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about-copy{font-size:18px;line-height:1.75;color:var(--secondary)}
+.about-copy p+p{margin-top:16px}
+.education{display:grid;gap:12px}
+.edu{border:1px solid var(--line);border-radius:7px;padding:21px 24px;background:white}
+.edu h3{font-size:16px;line-height:1.4;letter-spacing:-.3px}
+.edu p{font-size:13px;color:var(--secondary);margin-top:5px}
+.edu strong{font-size:12px;color:var(--blue);display:inline-block;margin-top:7px}
+.skills-section{background:#f0f3f7}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.skill-card{background:white;border:1px solid var(--line);border-radius:7px;padding:23px}
+.skill-card h3{font-size:16px;letter-spacing:-.3px;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{background:#eef2f7;color:#405169;font-size:12px;border-radius:4px;padding:5px 9px;line-height:1.5}
+.timeline{border-top:1px solid var(--line)}
+.experience{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:28px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.experience time{font-size:14px;font-weight:700;color:var(--blue)}
+.experience h3{font-size:17px;line-height:1.4;margin-bottom:3px}
+.org,.experience-description{font-size:14px;color:var(--secondary)}
+.projects-grid:not(:empty){display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.projects-grid:not(:empty)+.empty{display:none}
+.empty{padding:52px 24px;text-align:center;border:1px dashed #bdc8d7;background:#fff;border-radius:8px;color:var(--secondary)}
+.empty h3{font-size:19px;color:var(--ink);margin-bottom:7px}
+.empty p{font-size:14px}
+.contact{background:var(--dark);color:white}
+.contact .overline{color:#a9caff}.contact .overline:before{background:#a9caff}
+.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.contact h2{max-width:700px}
+.contact p{font-size:16px;color:#bdcde4;margin-top:15px}
+.contact-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.contact-links a{border:1px solid #72849e;padding:12px 20px;border-radius:6px;font-size:14px;font-weight:700;white-space:nowrap}
+.contact-links a:first-child{background:#fff;color:var(--dark);border-color:white}
+.contact-links a:hover{background:#dce9ff;color:var(--dark)}
+.footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:25px;color:var(--secondary);font-size:12px}
+.footer a{font-weight:700}
+@media(max-width:900px){.wrap{width:calc(100% - 56px)}.hero{gap:32px;padding-block:72px}.profile{min-height:390px}.links{gap:16px}.about-grid{gap:28px}.skills-grid{grid-template-columns:repeat(2,1fr)}.section{padding-block:64px}.experience{grid-template-columns:70px 1fr 1fr;gap:18px}}
+@media(max-width:640px){.wrap{width:calc(100% - 36px)}.nav{flex-wrap:wrap;gap:9px;padding-block:12px}.brand{font-size:14px}.logo{width:34px;height:34px}.links{width:100%;overflow-x:auto;white-space:nowrap;gap:17px;padding:3px 0 4px;font-size:12px}.nav-action{padding:4px 8px}.hero{grid-template-columns:1fr;gap:32px;padding-block:50px}.hero h1{font-size:clamp(55px,14vw,85px)}.profile{min-height:310px;padding:23px}.monogram{font-size:115px}.section{padding-block:55px}.section-heading,.contact-inner{display:block}.section-description{margin-top:10px}.about-grid{grid-template-columns:1fr}.about-copy{font-size:16px}.skills-grid{grid-template-columns:1fr}.experience{grid-template-columns:55px 1fr;gap:8px 12px}.experience-description{grid-column:2}.contact-links{margin-top:23px}.projects-grid:not(:empty){grid-template-columns:1fr}.footer{align-items:flex-start}.footer a{white-space:nowrap}.empty{padding:35px 17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="header">
+<nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="#home"><span class="logo" aria-hidden="true">JM</span>Jana Mamdouh</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="nav-action" href="https://github.com/Jana-Mamdouh" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</nav>
+</header>
+<main id="home">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div>
+<div class="overline">Full-stack development</div>
+<h1 id="hero-title">Jana <span>Mamdouh.</span></h1>
+<p class="hero-role">Computer Science Student &amp; Full-Stack Developer</p>
+<p class="hero-desc">I build software with a focus on thoughtful interfaces, reliable backend systems and clean, maintainable code.</p>
+<div class="actions"><a class="btn btn-main" href="#projects">View my work <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="#contact">Get in touch <span aria-hidden="true">→</span></a></div>
+</div>
+<div class="profile">
+<div class="profile-top"><span>Computer Science</span><span>Egypt</span></div>
+<div class="monogram" aria-hidden="true">JM</div>
+<div class="profile-bottom"><div class="location">Based in Giza, Egypt</div><p>Frontend · Backend · Software Engineering</p></div>
+</div>
+</section>
+<section id="about" class="section">
+<div class="wrap">
+<div class="section-heading"><div><div class="overline">About me</div><h2>Learning. Building. Growing.</h2></div></div>
+<div class="about-grid"><div class="about-copy"><p>I'm a Computer Science student with an interest in full-stack engineering, from creating accessible web interfaces to designing RESTful APIs and working with databases.</p><p>My studies and technical training have helped me develop a practical foundation in software development, and I'm eager to keep learning through new opportunities and real-world challenges.</p></div>
+<div class="education" aria-label="Education">
+<article class="edu"><h3>October University for Modern Sciences and Arts</h3><p>Computer Science · 2023–2027 (expected)</p><strong>GPA: 3.19 / 4.00</strong></article>
+<article class="edu"><h3>University of Greenwich</h3><p>Computer Science · 2023–2027 (expected)</p><strong>GPA: 3.67 / 4.00</strong></article>
+</div></div>
+</div>
+</section>
+<section id="skills" class="section skills-section"><div class="wrap">
+<div class="section-heading"><div><div class="overline">Technical skills</div><h2>My development toolkit.</h2></div><p class="section-description">Languages, frameworks and tools explored through my studies and technical training.</p></div>
+<div class="skills-grid">
+<article class="skill-card"><h3>Frontend</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>Angular</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Bootstrap</span></div></article>
+<article class="skill-card"><h3>Backend</h3><div class="tags"><span>ASP.NET Core</span><span>Node.js</span><span>Express</span><span>NestJS</span><span>Spring Boot</span><span>REST APIs</span></div></article>
+<article class="skill-card"><h3>Programming</h3><div class="tags"><span>C</span><span>C++</span><span>C#</span><span>Java</span><span>Python</span><span>SQL</span></div></article>
+<article class="skill-card"><h3>Databases</h3><div class="tags"><span>SQL Server</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span></div></article>
+<article class="skill-card"><h3>DevOps &amp; Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Docker</span><span>Kubernetes</span><span>Helm</span></div></article>
+<article class="skill-card"><h3>Software Engineering</h3><div class="tags"><span>Clean Architecture</span><span>Dependency Injection</span><span>JWT</span><span>Agile</span><span>Microservices</span></div></article>
+</div>
+</div></section>
+<section id="experience" class="section"><div class="wrap">
+<div class="section-heading"><div><div class="overline">Experience &amp; training</div><h2>My learning journey.</h2></div></div>
+<div class="timeline">
+<article class="experience"><time datetime="2026">2026</time><div><h3>AI Trainee</h3><p class="org">Information Technology Institute (ITI)</p></div><p class="experience-description">Artificial intelligence training.</p></article>
+<article class="experience"><time datetime="2026">2026</time><div><h3>Backend Development — .NET</h3><p class="org">Route IT Training</p></div><p class="experience-description">ASP.NET Core, REST APIs, Entity Framework Core, SQL Server, authentication and layered architecture.</p></article>
+<article class="experience"><time datetime="2025">2025</time><div><h3>Frontend Development — Angular</h3><p class="org">Route IT Training</p></div><p class="experience-description">Angular, reactive forms, RxJS, routing, HTTP services and scalable frontend architecture.</p></article>
+<article class="experience"><time datetime="2025">2025</time><div><h3>The Green Leap — Summer Program</h3><p class="org">CIB Egypt</p></div><p class="experience-description">Banking, finance, sustainability and a collaborative case study.</p></article>
+</div>
+</div></section>
+<section id="projects" class="section"><div class="wrap">
+<div class="section-heading"><div><div class="overline">Portfolio</div><h2>My projects.</h2></div><a class="btn btn-secondary" href="https://github.com/Jana-Mamdouh" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+<!-- Add only approved project cards inside this container. Keep it empty until then. -->
+<div class="projects-grid" id="project-list"></div>
+<div class="empty"><h3>Projects coming soon.</h3><p>Selected work will be added here with project details, source code and live demos when available.</p></div>
+</div></section>
+<section id="contact" class="section contact"><div class="wrap contact-inner">
+<div><div class="overline">Contact</div><h2>Let's connect.</h2><p>Get in touch about internships, opportunities and collaborations.</p></div>
+<div class="contact-links"><a href="https://www.linkedin.com/in/jana-mamdouh-a366472ba" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Jana-Mamdouh" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></section>
+</main>
+<footer class="wrap footer"><span>© <span id="year">2026</span> Jana Mamdouh.</span><a href="#home">Back to top ↑</a></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
